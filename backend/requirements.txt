@@ -19,6 +19,7 @@ PyMuPDF==1.27.2.3
 
 # --- Vector database & lightweight ONNX embeddings ---
 chromadb==1.5.9
+tokenizers>=0.20.0,<1.0.0   # chromadb ONNXMiniLM_L6_V2 requires enable_truncation (removed in tokenizers 1.0+)
 
 # --- LLM (Groq cloud API) ---
 groq==1.4.0
