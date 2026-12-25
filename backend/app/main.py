@@ -11,7 +11,6 @@ from app.routes.upload import router as upload_router
 from app.routes.test_db import router as db_router
 from app.routes.chunk_test import router as chunk_router
 from app.routes.test_embedding import router as embedding_router
-from app.routes.document import router as document_router          # legacy /ingest
 from app.routes.documents import router as documents_router        # Phase-3 management
 from app.routes.search import router as search_router
 from app.routes.chat import router as chat_router
@@ -51,7 +50,6 @@ app.include_router(search_router)
 app.include_router(documents_router)   # Phase-3: /documents management
 app.include_router(summarize_router)   # Phase-4: /summarize and /extract
 app.include_router(compare_router)     # Phase-5: /compare
-app.include_router(document_router)    # legacy: /ingest debug endpoint
 # Debug / test routes (kept for development convenience)
 app.include_router(db_router)
 app.include_router(chunk_router)

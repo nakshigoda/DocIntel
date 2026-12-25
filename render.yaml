@@ -13,3 +13,7 @@ services:
         value: qwen/qwen3.8-27b
       - key: MONGO_URI
         sync: false          # Set manually in Render dashboard (MongoDB Atlas URI)
+      - key: ANONYMIZED_TELEMETRY
+        value: "False"
+      - key: PYTHONUNBUFFERED
+        value: "1"

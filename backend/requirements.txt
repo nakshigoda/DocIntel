@@ -17,10 +17,7 @@ python-dotenv==1.2.2
 # --- PDF processing ---
 PyMuPDF==1.27.2.3
 
-# --- Embeddings (local, no API key) ---
-sentence-transformers==5.5.1
-
-# --- Vector database ---
+# --- Vector database & lightweight ONNX embeddings ---
 chromadb==1.5.9
 
 # --- LLM (Groq cloud API) ---
@@ -28,6 +25,3 @@ groq==1.4.0
 
 # --- Numerical ---
 numpy==2.4.6
-
-# --- FAISS (retained for backward compat, will be removed in Phase 5) ---
-faiss-cpu==1.14.3

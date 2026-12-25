@@ -30,7 +30,7 @@ CHUNK_OVERLAP = 150   # overlap between consecutive chunks
 TOP_K_RETRIEVAL = 5   # default top-k for semantic search
 
 # --- Embedding model ---
-EMBEDDING_MODEL = "paraphrase-MiniLM-L3-v2"
+EMBEDDING_MODEL = "all-MiniLM-L6-v2 (ONNX)"
 EMBEDDING_DIM = 384
 
 # --- OCR ---
